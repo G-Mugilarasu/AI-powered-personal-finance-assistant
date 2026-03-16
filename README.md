@@ -53,9 +53,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 🤝 Contributing
 We welcome contributions! Fork the repo, create a new branch, and submit a pull request.
-
-## 📞 Contact
-For queries or collaborations, reach out via [vmv2k05@gmail.com](mailto:email@example.com) or visit our [GitHub Issues](https://github.com/Murugavl/AI-powered-personal-finance/issues).
-
----
-Developed with ❤️ by [Murugavel V] 🚀
