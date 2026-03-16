@@ -1,0 +1,15 @@
+import { clerkMiddleware } from "@clerk/nextjs/server";
+import { NextResponse } from "next/server";
+
+export default function middleware(request: any, event: any) {
+  if (process.env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY === "offline") {
+    return NextResponse.next();
+  }
+  return clerkMiddleware({
+    publicRoutes: ["/auth/login", "/auth/sign-up"],
+  })(request, event);
+}
+
+export const config = {
+  matcher: ["/((?!.*\\..*|_next).*)", "/", "/(api|trpc)(.*)"],
+};
